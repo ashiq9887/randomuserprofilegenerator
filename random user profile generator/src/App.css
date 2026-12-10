@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #222;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f3a5f;
+  color: white;
+  padding: 12px 24px;
+}
+
+.logo {
+  margin: 0;
+}
+
+.links a {
+  color: #cfd8e6;
+  text-decoration: none;
+  margin-left: 20px;
+  padding-bottom: 4px;
+}
+
+.links a.active {
+  color: white;
+  border-bottom: 2px solid white;
+}
+
+/* ---------- Buttons ---------- */
+.button-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #2f6fed;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1f56c4;
+}
+
+.btn:disabled {
+  background-color: #a0a8b5;
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  background-color: #d64545;
+}
+
+.clear-btn:hover {
+  background-color: #b53434;
+}
+
+.save-btn {
+  background-color: #2e9e5b;
+  margin-top: 10px;
+}
+
+.save-btn:hover {
+  background-color: #247d48;
+}
+
+.remove-btn {
+  background-color: #d64545;
+  margin-top: 10px;
+}
+
+/* ---------- Cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.slno {
+  font-weight: bold;
+  color: #666;
+  text-align: left;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.empty {
+  color: #666;
+}
+
+.error {
+  color: #d64545;
+}
